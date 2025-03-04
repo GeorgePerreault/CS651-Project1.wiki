@@ -24,7 +24,7 @@ $0.0855 per GB
 2. what happens when reboot instance& what can you do?
 What are your options if you want to publish the URL to the public?  what are the fees incurred?
 
-When an instance is launched using a default VPC, it is assigned a public IPv4 address by default. You can assign a public IPv6 address if an IPv6 CIDR block is associated with the VPC and subnet
+When an instance is launched using a default VPC, it is assigned a public IPv4 address by default, however you can choose to disable this feature. You can assign a public IPv6 address if an IPv6 CIDR block is associated with the VPC and subnet. This can be done in the learner lab.
 
 Cost 
 
