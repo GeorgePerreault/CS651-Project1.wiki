@@ -18,6 +18,6 @@ Website Link: http://12345project1buckets3.s3-website-us-west-1.amazonaws.com
 
 The costs involved would be:
 
-Storage: $0.023 per GB per month
-Data Transfer: $0.09 per GB
+Storage: $0.023 per GB per month,
+Data Transfer: $0.09 per GB,
 GET Requests: $0.0004 per 1000 requests
