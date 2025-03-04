@@ -9,17 +9,25 @@
 	  
       For windows: should use .ppk  
       For Mac, I use .pem  
-![][image2]
+
 
 1.2 Add Security Group Rules: according to the table,   
-![][image3]
 
-![][image4]![][image5]  
+![Screenshot 2025-03-04 at 1 36 01 AM](https://github.com/user-attachments/assets/b45dd727-5990-4c10-9aef-6f08aeaf4e56)
+
+![Screenshot 2025-03-04 at 12 45 59 AM](https://github.com/user-attachments/assets/c751ab5c-39b4-419c-b9f5-05a3dcbd5212)
+
+
+![Screenshot 2025-03-04 at 1 36 01 AM](https://github.com/user-attachments/assets/e155f027-f9b6-4694-9902-05f303c2fb70)
+
+ 
 1.3 Launch and Download Key Pair.
 
 ## **🛠️ Step 2: Install Apache Web Server**
 
-2.1 Connect to EC2, run:  
+2.1
+
+ Connect to EC2, run:  
 chmod 400 your-key-file.pem  
 ssh \-i your-key-file.pem ubuntu@your-ec2-public-ip
 
@@ -30,8 +38,12 @@ sudo apt update
 sudo apt install apache2 \-y  
 sudo systemctl enable apache2  
 sudo systemctl start apache2  
-![][image6]  
-![][image7]
+
+![Screenshot 2025-03-04 at 1 36 01 AM](https://github.com/user-attachments/assets/0f7adf5f-7136-4bfa-a23b-766870e9e291)
+
+
+![Screenshot 2025-03-04 at 12 55 45 AM](https://github.com/user-attachments/assets/0efcc347-5672-4dbb-b804-821fd003442d)
+
 
 [http://52.91.13.95](http://52.91.13.95) I can see the Apache welcome page.
 
@@ -41,15 +53,18 @@ sudo systemctl start apache2
 run:  
 scp \-i your-key-file.pem \-r /path/to/your/website/\* ubuntu@your-ec2-public-ip:/var/www/html/
 
-![][image8]
+
+![Screenshot 2025-03-04 at 1 46 42 AM](https://github.com/user-attachments/assets/4c591a27-3da8-43ee-9162-262dd4524850)
+
 
 so we can upload the dist, instead of the whole project\!  
 run:  
 scp \-i your-key-file.pem \-r /path/to/CS651-Project1-main/dist/\* ubuntu@52.91.13.95:/var/www/html/ 
 
-![][image9]
+![Screenshot 2025-03-04 at 2 22 02 AM](https://github.com/user-attachments/assets/4e985fa5-cd32-4cda-8f54-bfc34ffd4bc9)
 
-![][image10]
+![Screenshot 2025-03-04 at 2 23 51 AM](https://github.com/user-attachments/assets/7cf77308-0ea1-4517-a8c4-35362249a486)
+
 
 [http://52.91.13.95](http://52.91.13.95)
 
@@ -83,7 +98,9 @@ Build Docker image locally:
 
 run: docker build \-t your-dockerhub-username/project1-part2 .
 
-![][image11]
+
+![Screenshot 2025-03-04 at 3 08 34 AM](https://github.com/user-attachments/assets/36058180-5cad-45ab-b8ab-c649e7652625)
+
 
 Push to DockerHub
 
@@ -93,7 +110,8 @@ docker login
 
 docker push your-dockerhub-username/project1-part2
 
-![][image12]
+![Screenshot 2025-03-04 at 3 10 42 AM](https://github.com/user-attachments/assets/5bf29a29-0f46-4797-a2e8-60216b53f67d)
+
 
 4.4 Deploy on EC2 via Docker
 
@@ -103,13 +121,17 @@ run:
 
 sudo docker run \-d \-p 80:80 your-dockerhub-username/project1-part2
 
-![][image13]
 
-![][image14]
+![Screenshot 2025-03-04 at 3 12 23 AM](https://github.com/user-attachments/assets/75695a30-eece-4917-b5c1-e1a22b476dce)
+
+![Screenshot 2025-03-04 at 3 14 50 AM](https://github.com/user-attachments/assets/e4bb6a26-64bd-489b-b3c6-02b68cf8b799)
+
 
 check the [http://52.91.13.95](http://52.91.13.95)
 
-![][image15]
+
+![Screenshot 2025-03-04 at 3 18 22 AM](https://github.com/user-attachments/assets/47d78158-a04d-47be-8837-ea3783c2d2f2)
+
 
 **Special Issue 1 – What happens when an instance stops running?**
 
