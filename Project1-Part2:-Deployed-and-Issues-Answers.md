@@ -1,8 +1,11 @@
 🛠️ **Step 1: Create a Free Tier AWS EC2 Instance:**
 
 1.1 Log in to AWS Console  
-      Launch AWS Academy Learner Lab and launch EC2 Instance  
-![][image1]  
+      Launch AWS AcademLearner Lab and launch EC2 Instance  
+
+![Screenshot 2025-03-04 at 12 41 08 AM](https://github.com/user-attachments/assets/9ea3c235-4704-403e-bce2-4f627f56a121)
+
+
 	  
       For windows: should use .ppk  
       For Mac, I use .pem  
