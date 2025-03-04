@@ -11,3 +11,6 @@
 ![image](https://github.com/user-attachments/assets/b203ab06-32d1-4ea7-8a02-7b62bf18d774)
 
 5. Found the URL for the website from the bucket website endpoint
+
+Website Link: http://12345project1buckets3.s3-website-us-west-1.amazonaws.com
+![image](https://github.com/user-attachments/assets/43b349e7-96c6-45cb-84be-446a6b1629da)
