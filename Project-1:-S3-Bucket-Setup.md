@@ -13,7 +13,7 @@
 5. Found the URL for the website from the bucket website endpoint
 ![image](https://github.com/user-attachments/assets/43b349e7-96c6-45cb-84be-446a6b1629da)
 
-Website Link: http://12345project1buckets3.s3-website-us-west-1.amazonaws.com
+Website Link: http://project1bucketforcs651.s3-website-us-east-1.amazonaws.com
 ![image](https://github.com/user-attachments/assets/21d1c71b-a7e1-46f4-bdf2-7b69d39033e4)
 
 The costs involved would be:
