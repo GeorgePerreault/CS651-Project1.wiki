@@ -26,7 +26,9 @@ GET Requests: $0.0004 per 1000 requests
 
 
 AWS S3 Setup for Mac:
+
 YouTube Link = https://www.youtube.com/watch?v=ZgD3jEvvef8
+
 Website:  http://abcdefgpwang.s3-website-us-east-1.amazonaws.com/
 
 1. Create an S3 Bucket:
