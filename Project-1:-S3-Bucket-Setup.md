@@ -23,3 +23,33 @@ The costs involved would be:
 Storage: $0.023 per GB per month,
 Data Transfer: $0.09 per GB,
 GET Requests: $0.0004 per 1000 requests
+
+
+AWS S3 Setup for Mac:
+YouTube Link = https://www.youtube.com/watch?v=ZgD3jEvvef8
+Website:  http://abcdefgpwang.s3-website-us-east-1.amazonaws.com/
+
+1. Create an S3 Bucket:
+
+![Screenshot 2025-03-05 at 3 38 21 PM](https://github.com/user-attachments/assets/6268aa40-7c0a-42e2-9878-8d7bda47e609)
+
+2. Upload Website Files
+
+![Screenshot 2025-03-05 at 3 43 15 PM](https://github.com/user-attachments/assets/d16bf1a9-6336-49e7-a1ce-651bd8fd9ce4)
+
+3. Enable Static Website Hosting
+
+![Screenshot 2025-03-05 at 3 47 38 PM](https://github.com/user-attachments/assets/7f156313-f998-4a88-b8e7-11d39f846631)
+
+4. Set Bucket Policy (Public Access)
+
+![Screenshot 2025-03-05 at 6 32 21 PM](https://github.com/user-attachments/assets/cbd8bc70-17b5-4709-bcc8-fd21b19deb92)
+
+![Screenshot 2025-03-05 at 6 34 18 PM](https://github.com/user-attachments/assets/ce2fdf8f-01aa-4a19-a77d-69c6cf90a3bf)
+
+![Screenshot 2025-03-05 at 6 34 52 PM](https://github.com/user-attachments/assets/a84ebbcf-ab13-4161-ae09-88e153184685)
+
+
+
+
+
