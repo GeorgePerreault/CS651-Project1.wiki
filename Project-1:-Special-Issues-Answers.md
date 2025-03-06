@@ -31,6 +31,7 @@ When you stop an EC2 instance, the data on the root volume (Ephemeral Storage) m
 * Additional snapshot storage costs apply for incremental backups.
 
 Cost:
+
 Archiving an EBS Snapshot
 
 $0.0125 per GB-month
