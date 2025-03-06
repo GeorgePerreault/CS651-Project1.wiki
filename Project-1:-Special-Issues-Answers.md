@@ -1,40 +1,3 @@
-1. what happens when an instance stops running?
-what are the cost involved?
-
-Cost:
-Archiving an EBS Snapshot
-
-$0.0125 per GB-month
-
-Storing it in S3 as an AMI
-
-$0.023 per GB
-
-Reinstating AMI
-
-$0.03 per GB
-
-Duplicating
-
-$0.020 per GB
-
-Total:
-$0.0855 per GB
-
-2. what happens when reboot instance& what can you do?
-What are your options if you want to publish the URL to the public?  what are the fees incurred?
-
-When an instance is launched using a default VPC, it is assigned a public IPv4 address by default, however you can choose to disable this feature. You can assign a public IPv6 address if an IPv6 CIDR block is associated with the VPC and subnet. This can be done in the learner lab.
-
-Cost 
-
-For in-use Public IPv4 Address $0.005 per hour
-
-For idle Public IPv4 Address $0.005 per hour
-
-For using an Amazon-provided IPv4 block $0.008 per hour
-
-
 **For Mac:**
 
 Special Issue 1 – What happens when an instance stops running?
@@ -67,11 +30,33 @@ When you stop an EC2 instance, the data on the root volume (Ephemeral Storage) m
 * Standard storage rates apply (around $0.023/GB per month).
 * Additional snapshot storage costs apply for incremental backups.
 
+Cost:
+Archiving an EBS Snapshot
+
+$0.0125 per GB-month
+
+Storing it in S3 as an AMI
+
+$0.023 per GB
+
+Reinstating AMI
+
+$0.03 per GB
+
+Duplicating
+
+$0.020 per GB
+
+Total:
+$0.0855 per GB
+
 **Special Issue 2 – What happens when you reboot the instance?**
 
 **Key Issue:**
 * When you reboot an EC2 instance, the public IP address changes.
 * This breaks any previously shared URLs.
+
+When an instance is launched using a default VPC, it is assigned a public IPv4 address by default, however you can choose to disable this feature. You can assign a public IPv6 address if an IPv6 CIDR block is associated with the VPC and subnet. This can be done in the learner lab.
 
 **Solution 1 - Use Elastic IP (EIP)**
 
@@ -94,3 +79,12 @@ When you stop an EC2 instance, the data on the root volume (Ephemeral Storage) m
 * Another option is to link your EC2 instance to a custom domain name using Route 53.
 * When IP changes, you can manually update the DNS record to point to the new IP.
 * Less convenient than Elastic IP, but a valid approach if you want to use your own domain.
+
+
+Costs:
+
+For in-use Public IPv4 Address $0.005 per hour
+
+For idle Public IPv4 Address $0.005 per hour
+
+For using an Amazon-provided IPv4 block $0.008 per hour
