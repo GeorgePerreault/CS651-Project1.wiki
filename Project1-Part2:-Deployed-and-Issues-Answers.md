@@ -1,3 +1,4 @@
+For MAC:
 🛠️ **Step 1: Create a Free Tier AWS EC2 Instance:**
 
 1.1 Log in to AWS Console  
